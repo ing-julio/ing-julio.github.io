@@ -94,6 +94,12 @@ section { padding-block: 4.5rem; }
 .servicio, .panel { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 1.1rem; padding: 1.5rem; box-shadow: var(--sombra); }
 .servicio { display: flex; flex-direction: column; align-items: flex-start; }
 .servicio .enlace { margin-top: auto; }
+.con-pagina { position: relative; transition: box-shadow .2s; }
+.con-pagina:hover { box-shadow: var(--sombra-alta); }
+.con-pagina .enlace::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.cursos { margin-block: 1.75rem; }
+h2.curso { font-size: 1.22rem; margin-bottom: .5rem; }
+h2.curso::after { display: none; }
 .servicio > .icono, .panel > .icono { width: 3rem; height: 3rem; padding: .7rem; margin-bottom: 1rem; border-radius: .85rem; color: #fff; background: linear-gradient(135deg, #1e3a8a, #4263eb); }
 .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; margin: 0 0 .5rem; font-size: .85rem; color: var(--suave); }
 .enlace { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
