@@ -97,9 +97,15 @@ section { padding-block: 4.5rem; }
 .con-pagina { position: relative; transition: box-shadow .2s; }
 .con-pagina:hover { box-shadow: var(--sombra-alta); }
 .con-pagina .enlace::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
-.cursos { margin-block: 1.75rem; }
-h2.curso { font-size: 1.22rem; margin-bottom: .5rem; }
-h2.curso::after { display: none; }
+.cursos { display: grid; gap: 1rem; margin-block: 1.75rem; }
+.categoria summary { gap: .85rem; color: var(--texto); list-style: none; }
+.categoria summary::-webkit-details-marker { display: none; }
+.categoria summary::before { content: "+"; width: 1rem; margin: 0; font-size: 1.4rem; color: var(--enlace); }
+.categoria[open] summary::before { content: "−"; }
+.categoria summary h2 { font-size: 1.22rem; margin: 0; }
+.categoria summary h2::after { display: none; }
+.categoria ul { display: grid; gap: 1.25rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); list-style: none; margin: 1rem 0 0; padding: 1rem 0 0; border-top: 1px solid var(--borde); }
+.categoria li p { margin: 0; color: var(--suave); }
 .servicio > .icono, .panel > .icono { width: 3rem; height: 3rem; padding: .7rem; margin-bottom: 1rem; border-radius: .85rem; color: #fff; background: linear-gradient(135deg, #1e3a8a, #4263eb); }
 .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; margin: 0 0 .5rem; font-size: .85rem; color: var(--suave); }
 .enlace { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
